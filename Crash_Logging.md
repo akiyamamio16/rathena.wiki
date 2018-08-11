@@ -22,6 +22,9 @@ Collection methods
 
 There's lots of software that will let you do automatic, semi-automatic or manual crash information collection.
 
-You can either use Visual Studio or GDB ( see: [GDB](GDB#start-rathena-with-gdb) ) to run the server in debug mode and reproduce the crash. Or you just compile your server so it will generate a core dump (see: [GDB](GDB#generating-a-core-file) ).
+* Windows
+  * [Visual Studio](Visual-Studio-Debugger)
+* Linux
+  * [GDB](GDB)
 
 [Category:Debugging](/Category:Debugging "wikilink")
