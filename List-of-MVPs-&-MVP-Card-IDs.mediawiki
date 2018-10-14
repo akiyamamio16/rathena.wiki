@@ -4,7 +4,7 @@
 ! style="text-align: center;" | Card ID
 ! style="text-align: center;" | Card Name
 |-
-| 1038| Osiris| 4144| Osiris Card|-
+| 1038 | Osiris | 4144 | Osiris Card |-
 | 1039| Baphomet| 4147| Baphomet Card|-
 | 1046| Doppelganger| 4142| Doppelganger Card|-
 | 1059| Mistress| 4132| Mistress Card|-
