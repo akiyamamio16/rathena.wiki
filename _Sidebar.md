@@ -20,4 +20,4 @@
 * [Diff](diff) files
 
 ## Misc Databases
-* [MVPs & MVP Card IDs](MVP-Card-IDs)
+* [MVPs & MVP Card IDs](List-of-MVPs-%26-MVP-Card-IDs)
