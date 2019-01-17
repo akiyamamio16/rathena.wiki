@@ -16,13 +16,13 @@ Using VS Debugger with rAthena
 Start rAthena with VS Debugger
 ------------------------------
 When you can reproduce a crash, it's often useful to directly start rAthena from VS Debugger.
-In this example we'll start the map-server in debug mode by making sure the option on the main navigation bar is set to Debug from the rAthena solution file. Compile your rAthena solution. Once it's done right click the server that is crashing (login, char, map) from the Solution Explorer and select Debug > Start Instance.
+Compile your rAthena solution. Once it's done right click the server that is crashing (login, char, map) from the Solution Explorer and select Debug > Start Instance. Now that the selected server is running in debug mode, execute the `runserver.bat` file to start the other two servers in a normal state.
 
-The instance will start and at this point we can reproduce the crash. When a window comes up asking if you want to break or continue, click continue once and then break when the second window pops up. This should now take you to the location of the crash point.
+At this point we can reproduce the crash. Once the crash has been achieved, a window will open asking if you want to break or continue. Click continue once and then break when the second window pops up. This should now take you to the location of the crash point.
 
-Sometimes these locations are C/C++ libraries, so make sure you navigate to the last rAthena function called. This can easily be done by looking at the bottom of your display and following the [Call Stack](https://docs.microsoft.com/en-us/visualstudio/debugger/how-to-use-the-call-stack-window). Double clicking on each entry will take you to the location.
+Sometimes these locations are C/C++ libraries, so make sure you navigate to the last rAthena function called. This can easily be done by looking at the bottom of your MSVS display and following the [Call Stack](https://docs.microsoft.com/en-us/visualstudio/debugger/how-to-use-the-call-stack-window). Double clicking on each entry will take you to the location.
 
-If you feel that is a development problem, feel free to submit a bug with that full report and one of the core developers can look into it.
+If you feel that is a development problem, submit a bug with the full report given by MSVS and one of the core developers can look into it.
 
 See Also
 --------
