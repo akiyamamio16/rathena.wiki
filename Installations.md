@@ -1,5 +1,6 @@
 ### Operating System
 * [CentOS](Install-on-Centos)
+* [Ubuntu](Install-on-Ubuntu)
 * [Debian](Install-on-Debian)
 * [FreeBSD](Install-on-FreeBSD)
 * [Windows](Install-on-Windows)
