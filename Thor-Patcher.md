@@ -5,19 +5,21 @@ Thor uses a .thor proprietary format which can be way better compressed than GPF
 ## Files
 After downloading one of the appropriate versions of Thor, a series of folders are included in the package, the relevant ones are:
 
-• Additional Skins
+* Additional Skins
+
 An extra Skin included by Aeomin as an alternative option to the default one.
 
-• Patcher
+* Patcher
 
 **Thor.exe** is the main file and the one that will be distributed to Players.
-• Tools
+
+* Tools
 
 **CheckSum** useful to get Hash of the files you're dealing with, you'll have to keep this one if you want to update your Patcher and/or Client using the designed functions for it.
 
 **ThorGenerator.exe** used to make .thor files, it's highly obsolete now that [GRF Editor](https://rathena.org/board/topic/77080-grf-grf-editor/) supports the creation of .thor files, and it's way more efficient in doing so.
 
-• Web
+* Web
 
 **main.ini**
 
