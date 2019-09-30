@@ -4,4 +4,4 @@ Thor uses a .thor proprietary format which can be way better compressed than GPF
 
 # Know Issues
 * Version 2.6.4.8 is stable but can't open the Client unless it's run with Admin Privileges.
-* Version 2.6.4.13b is stable but can't update itself through their own patches.
+* Version 2.6.4.13b is stable but can't update itself through its own patches.
