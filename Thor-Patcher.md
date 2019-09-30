@@ -9,12 +9,18 @@ After downloading one of the appropriate versions of Thor, a series of folders a
 An extra Skin included by Aeomin as an alternative option to the default one.
 
 • Patcher
+
 **Thor.exe** is the main file and the one that will be distributed to Players.
 • Tools
+
 **CheckSum** useful to get Hash of the files you're dealing with, you'll have to keep this one if you want to update your Patcher and/or Client using the designed functions for it.
+
 **ThorGenerator.exe** used to make .thor files, it's highly obsolete now that [GRF Editor](https://rathena.org/board/topic/77080-grf-grf-editor/) supports the creation of .thor files, and it's way more efficient in doing so.
+
 • Web
+
 **main.ini**
+
 **plist.txt**
 
 ## Known Issues
