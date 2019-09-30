@@ -7,6 +7,7 @@ After downloading one of the appropriate versions of Thor, a series of folders a
 
 • Additional Skins
 -- An extra Skin included by Aeomin as an alternative option to the default one.
+
 • Patcher
 -- **Thor.exe** is the main file and the one that will be distributed to Players.
 • Tools
