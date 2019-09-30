@@ -2,6 +2,6 @@ Thor Patcher is a third-party software developed by [Aeomin](https://rathena.org
 
 Thor uses a .thor proprietary format which can be way better compressed than GPFs or RGZs.
 
-## Know Issues
+## Known Issues
 * Version 2.6.4.8 is stable but can't open the Client unless it's run with Admin Privileges.
 * Version 2.6.4.13b is stable but can't update itself through its own patches.
