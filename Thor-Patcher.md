@@ -13,8 +13,8 @@ After downloading one of the appropriate versions of Thor, a series of folders a
     - **CheckSum** useful to get Hash of the files you're dealing with, you'll have to keep this one if you want to update your Patcher and/or Client using the designed functions for it.
     - **ThorGenerator.exe** used to make .thor files, it's highly obsolete now that [GRF Editor](https://rathena.org/board/topic/77080-grf-grf-editor/) supports the creation of .thor files, and it's way more efficient in doing so.
 * Web\
-    - **main.ini**
-    - **plist.txt**
+    - **main.ini** will be the file which will communicate to the patcher from your web host, where the files will be stored.
+    - **plist.txt** will list the files to be downloaded by the patcher.
 
 ## Known Issues
 * Version 2.6.4.8 is stable but can't open the Client unless it's run with Admin Privileges.
