@@ -21,7 +21,7 @@
 
 ## Misc Databases
 * [MVPs & Card IDs](List-of-MVPs-%26-MVP-Card-IDs)
-* [Miniboesses & Card IDs](List-of-Minibosses-%26-Card-IDs)
+* [Minibosses & Card IDs](List-of-Minibosses-%26-Card-IDs)
 
 ## Third-Party Software
 * [Thor Patcher](Thor-Patcher)
