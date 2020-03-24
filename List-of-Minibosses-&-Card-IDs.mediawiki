@@ -1,9 +1,8 @@
 {| class="wikitable"
-! style="text-align: center;" | Monster ID
-! style="text-align: center;" | Monster Name
-! style="text-align: center;" | Card ID
-! style="text-align: center;" | Card Name
-! style="text-align: center;" | Slot
+! style="text-align: center;" | Preview
+! style="text-align: center;" | Old Constant
+! style="text-align: center;" | New Constant
+
 |-
 | Picture
 | E_GASP
