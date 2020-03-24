@@ -5,238 +5,360 @@
 ! style="text-align: center;" | Card Name
 ! style="text-align: center;" | Slot
 |-
-| 1089
-| Toad
-| 4306
-| Toad Card
-| Garment
+| Picture
+| E_GASP
+| ET_SURPRISE
 |-
-| 1090
-| Mastering
-| 4197
-| Mastering Card
-| Garment
+| Picture
+| E_WHAT
+| ET_QUESTION
 |-
-| 1091
-| Dragon Fly
-| 4179
-| Dragon Fly Card
-| Garment
+| Picture
+| E_HO
+| ET_DELIGHT
 |-
-| 1092
-| Vagabond Wolf
-| 4183
-| Vagabond Wolf Card
-| Garment
+| Picture
+| E_LV
+| ET_THROB
 |-
-| 1093
-| Eclipse
-| 4266
-| Eclipse Card
-| Garment
+| Picture
+| E_SWT
+| ET_SWEAT
 |-
-| 1096
-| Angeling
-| 4054
-| Angeling Card
-| Armor
+| Picture
+| E_IC
+| ET_AHA
 |-
-| 1120
-| Ghostring
-| 4047
-| Ghostring Card
-| Armor
+| Picture
+| E_AN
+| ET_FRET
 |-
-| 1198
-| Dark Priest
-| 4171
-| Dark Priest Card
-| Weapon
+| Picture
+| E_AG
+| ET_ANGER
 |-
-| 1203
-| Mysteltainn
-| 4207
-| Mysteltainn Card
-| Shield
+| Picture
+| E_CASH
+| ET_MONEY
 |-
-| 1204
-| Ogretooth
-| 4254
-| Ogretooth Card
-| Shield
+| Picture
+| E_DOTS
+| ET_THINK
 |-
-| 1205
-| Executioner
-| 4250
-| Executioner Card
-| Shield
+| Picture
+| E_SCISSORS
+| ET_SCISSOR
 |-
-| 1259
-| Gryphon
-| 4163
-| Gryphon Card
-| Weapon 
+| Picture
+| E_ROCK
+| ET_ROCK
 |-
-| 1262
-| Mutant Dragonoid
-| 4203
-| Mutant Dragonoid Card
-| Weapon
+| Picture
+| E_PAPER
+| ET_WRAP
 |-
-| 1283
-| Chimera
-| 4300
-| Chimera Card
-| Armor 
+| Picture
+| E_KOREA
+| ET_FLAG
 |-
-| 1289
-| Maya Purple
-| 4198
-| Maya Purple Card
-| Headgear
+| Picture
+| E_LV2
+| ET_BIGTHROB
 |-
-| 1295
-| Owl Baron
-| 4238
-| Owl Baron Card
-| Accessory
+| Picture
+| E_THX
+| ET_THANKS
 |-
-| 1302
-| Dark Illusion
-| 4169
-| Dark Illusion Card
-| Headgear
+| Picture
+| E_WAH
+| ET_KEK
 |-
-| 1307
-| Cat o' Nine Tails
-| 4290
-| Cat O' Nine Tails Card
-| Footgear
+| Picture
+| E_SRY
+| ET_SORRY
 |-
-| 1320
-| Owl Duke
-| 4237
-| Owl Duke Card
-| Accessory
+| Picture
+| E_HEH
+| ET_SMILE
 |-
-| 1388
-| Archangeling
-| 4241
-| Arc Angeling Card
-| Headgear
+| Picture
+| E_SWT2
+| ET_PROFUSELY_SWEAT
 |-
-| 1582
-| Deviling
-| 4174
-| Deviling Card
-| Garment
+| Picture
+| E_HMM
+| ET_SCRATCH
 |-
-| 1681
-| Gemini-S58
-| 4354
-| Gemini-S58 Card
-| Headgear
+| Picture
+| E_NO1
+| ET_BEST
 |-
-| 1700
-| Dame of Sentinel
-| 4392
-| Dame of Sentinel Card
-| Armor
+| Picture
+| E_NO
+| ET_STARE_ABOUT
 |-
-| 1701
-| Mistress of Shelter
-| 4393
-| Mistress of Shelter Card
-| Armor
+| Picture
+| E_OMG
+| ET_HUK
 |-
-| 1702
-| Baroness of Retribution
-| 4391
-| Baroness of Retribution Card
-| Accessory
+| Picture
+| E_OH
+| ET_O
 |-
-| 1703
-| Lady Solace
-| 4394
-| Lady Solace Card
-| Weapon 
+| Picture
+| E_X
+| ET_X
 |-
-| 1704
-| Odium of Thanatos
-| 4396
-| Odium of Thanatos Card
-| Footgear
+| Picture
+| E_HLP
+| ET_HELP
 |-
-| 1705
-| Despero of Thanatos
-| 4397
-| Despero of Thanatos Card
-| Shield
+| Picture
+| E_GO
+| ET_GO
 |-
-| 1706
-| Maero of Thanatos
-| 4395
-| Maero of Thanatos Card
-| Weapon
+| Picture
+| E_SOB
+| ET_CRY
 |-
-| 1707
-| Dolor of Thanatos
-| 4398
-| Dolor of Thanatos Card
-| Weapon
+| Picture
+| E_GG
+| ET_KIK
 |-
-| 1720
-| Hydrolancer
-| 4384
-| Hydrolancer Card
-| Accessory 
+| Picture
+| E_KIS
+| ET_CHUP
 |-
-| 1754/1755
-| Skeggiold
-| 4406
-| Skeggiold Card
-| Weapon
+| Picture
+| E_KIS2
+| ET_CHUPCHUP
 |-
-| 1783
-| Galion
-| 4423
-| Galion Card
-| Accessory
+| Picture
+| E_PIF
+| ET_HNG
 |-
-| 1829
-| Sword Guardian
-| 4427
-| Sword Guardian Card
-| Weapon
+| Picture
+| E_OK
+| ET_OK
 |-
-| 1830
-| Bow Guardian
-| 4428
-| Bow Guardian Card
-| Weapon
+| Picture
+| E_MUTE
+| ET_CHAT_PROHIBIT
 |-
-| 1831
-| Salamander
-| 4429
-| Salamander Card
-| Garment
+| Picture
+| E_INDONESIA
+| ET_INDONESIA_FLAG
 |-
-| 1833
-| Kasa
-| 4431
-| Kasa Card
-| Garment
+| Picture
+| E_BZZ
+| ET_STARE
 |-
-| 1839
-| Byorgue
-| 4426
-| Byorgue Card
-| Armor
+| Picture
+| E_RICE
+| ET_HUNGRY
 |-
-| 1870
-| Necromancer
-| 4440
-| Necromancer Card
-| Weapon
+| Picture
+| E_AWSM
+| ET_COOL
 |-
+| Picture
+| E_MEH
+| ET_MERONG
+|-
+| Picture
+| E_SHY
+| ET_SHY
+|-
+| Picture
+| E_PAT
+| ET_GOODBOY
+|-
+| Picture
+| E_MP
+| ET_SPTIME
+|-
+| Picture
+| E_SLUR
+| ET_SEXY
+|-
+| Picture
+| E_COM
+| ET_COMEON
+|-
+| Picture
+| E_YAWN
+| ET_SLEEPY
+|-
+| Picture
+| E_GRAT
+| ET_CONGRATULATION
+|-
+| Picture
+| E_HP
+| ET_HPTIME
+|-
+| Picture
+| E_PHILIPPINES
+| ET_PH_FLAG
+|-
+| Picture
+| E_MALAYSIA
+| ET_MY_FLAG
+|-
+| Picture
+| E_SINGAPORE
+| ET_SI_FLAG
+|-
+| Picture
+| E_BRAZIL
+| ET_BR_FLAG
+|-
+| Picture
+| E_FLASH
+| ET_SPARK
+|-
+| Picture
+| E_SPIN
+| ET_CONFUSE
+|-
+| Picture
+| E_SIGH
+| ET_OHNO
+|-
+| Picture
+| E_DUM
+| ET_HUM
+|-
+| Picture
+| E_LOUD
+| ET_BLABLA
+|-
+| Picture
+| E_OTL
+| ET_OTL
+|-
+| Picture
+| E_DICE1
+| ET_DICE1
+|-
+| Picture
+| E_DICE2
+| ET_DICE2
+|-
+| Picture
+| E_DICE3
+| ET_DICE3
+|-
+| Picture
+| E_DICE4
+| ET_DICE4
+|-
+| Picture
+| E_DICE5
+| ET_DICE5
+|-
+| Picture
+| E_DICE6
+| ET_DICE6
+|-
+| Picture
+| E_INDIA
+| ET_INDIA_FLAG
+|-
+| Picture
+| E_LUV
+| ET_LUV
+|-
+| Picture
+| E_RUSSIA
+| ET_FLAG8
+|-
+| Picture
+| E_VIRGIN
+| ET_FLAG9
+|-
+| Picture
+| E_MOBILE
+| ET_MOBILE
+|-
+| Picture
+| E_MAIL
+| ET_MAIL
+|-
+| Picture
+| E_CHINESE
+| ET_ANTENNA0
+|-
+| Picture
+| E_ANTENNA1
+| ET_ANTENNA1
+|-
+| Picture
+| E_ANTENNA2
+| ET_ANTENNA2
+|-
+| Picture
+| E_ANTENNA3
+| ET_ANTENNA3
+|-
+| Picture
+| E_HUM
+| ET_HUM2
+|-
+| Picture
+| E_ABS
+| ET_ABS
+|-
+| Picture
+| E_OOPS
+| ET_OOPS
+|-
+| Picture
+| E_SPIT
+| ET_SPIT
+|-
+| Picture
+| E_ENE
+| ET_ENE
+|-
+| Picture
+| E_PANIC
+| ET_PANIC
+|-
+| Picture
+| E_WHISP
+| ET_WHISP
+|-
+| Picture
+| E_YUT1
+| ET_YUT1
+|-
+| Picture
+| E_YUT2
+| ET_YUT2
+|-
+| Picture
+| E_YUT3
+| ET_YUT3
+|-
+| Picture
+| E_YUT4
+| ET_YUT4
+|-
+| Picture
+| E_YUT5
+| ET_YUT5
+|-
+| Picture
+| E_YUT6
+| ET_YUT6
+|-
+| Picture
+| E_YUT7
+| ET_YUT7
+|-
+| Picture
+| E_MAX
+| ET_MAX
+| -
 |}
