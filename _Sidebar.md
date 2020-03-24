@@ -20,8 +20,9 @@
 * [Diff](diff) files
 
 ## Misc Databases
-* [MVPs & Card IDs](List-of-MVPs-%26-MVP-Card-IDs)
-* [Minibosses & Card IDs](List-of-Minibosses-%26-Card-IDs)
+* [Emotion Constant List](Emotion-List-Constants)
+* [Minibosses & Cards](List-of-Minibosses-%26-Card-IDs)
+* [MVPs & Cards](List-of-MVPs-%26-MVP-Card-IDs)
 
 ## Third-Party Software
 * [Thor Patcher](Thor-Patcher)
