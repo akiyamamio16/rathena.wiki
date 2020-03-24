@@ -2,7 +2,6 @@
 ! style="text-align: center;" | Preview
 ! style="text-align: center;" | Old Constant
 ! style="text-align: center;" | New Constant
-
 |-
 | Picture
 | E_GASP
