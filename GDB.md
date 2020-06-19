@@ -15,12 +15,14 @@ Debian Based (apt-get, aptitude or synaptic)
 
 On Debian based systems, you can use apt-get or aptitude, or the synaptic package manager to install gdb. If you prefer the terminal, you can issue ONE of the following to install gdb:
 
-`[sudo] aptitude install gdb`
-`[sudo] apt-get install gdb`
+```
+[sudo] aptitude install gdb
+[sudo] apt-get install gdb
+```
 
 If you have access to gdm and the synaptic package manager, you can simply search for 'gdb' and mark for complete installation.
 
-YUM based (Redhat systems)
+YUM based (Redhat/Centos systems)
 --------------------------
 
 On YUM based systems, you can simply issue the following to install gdb via RPM packages:
@@ -35,7 +37,7 @@ Typically GDM will come with an install of FreeBSD, but if it's not, it is best 
 Compiling from source
 ---------------------
 
-Use your favourite download manager (wget, etc) to get the .tar.gz of the latest stable version of gdb from gdb's website. (http://www.gnu.org/software/gdb/)
+Use your favorite download manager (wget, etc) to get the .tar.gz of the latest stable version of gdb from gdb's website. (http://www.gnu.org/software/gdb/)
 
 Extract the .tar.gz using the following command:
 
@@ -52,7 +54,28 @@ Should install it for use. If you're on a \*BSD based system, you may have to is
 Using gdb with rAthena
 ======================
 
-Start rathena with gdb
+Generating a core file
+----------------------
+First you need to set the size of core dumps to unlimited. For the current session you can type:
+
+`ulimit -c unlimited`
+
+Or to make this setting permanent edit `/etc/security/limits.conf` and uncomment `* soft core unlimited`. This requires a reboot.
+
+Then you need to reconfigure your rAthena with the gdb option enabled:
+
+`./configure --enable-debug=gdb`
+
+And recompile rAthena.
+
+```
+make clean
+make server
+```
+
+The next time the server crashes, it should generate a core file.
+
+Start rAthena with gdb
 ----------------------
 When you can reproduce a crash, it's often useful to directly start rAthena from gdb.
 In this example we'll start the map-server in gdb:
@@ -67,29 +90,13 @@ The map server starts and we can reproduce the crash. After the crash we can jus
 
 `gdb> bt full`
 
-
-Generating a core file
-----------------------
-First you need to set the size of core dumps to unlimited. For the current session you can type:
-
-`ulimit -c unlimited`
-
-Or to make this setting permanent edit `/etc/security/limits.conf` and uncomment `* soft core unlimited`.
-(Needs a reboot)
-
-Then you just need to reconfigure your rathena with the gdb option enabled:
-
-`./configure --enable-debug=gdb`
-
-And recompile rathena. The next time the server crashes, it should generate a core file.
-
 Viewing the core file
 ---------------------
-Find out which program(map/char/login server) crashed and it's core file (should be named the same as the server file with an additional ".core" extension).. then on the console, type:
+Find out which program (map/char/login server) crashed and the associated core file (should be named the same as the server file with an additional ".core" extension); type the following command:
 
-`gdb xxx-server xxx-server_sql.core`
+`gdb xxx-server xxx-server.core`
 
-If a valid dump was found, you should get a prompt
+If a valid dump was found, you should get a prompt.
 
 `gdb>`
 
