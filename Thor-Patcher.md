@@ -16,6 +16,14 @@ After downloading one of the appropriate versions of Thor, a series of folders a
     - **main.ini** will be the file which will communicate to the patcher from your web host, where the files will be stored.
     - **plist.txt** will list the files to be downloaded by the patcher.
 
+## Categories
+There are different models of content that can be configured and customized accordingly to the final design of the patcher.
+Some of those settings must be filled mandatorily in order for the patcher to work.
+
+* Status\
+   - **FontColor** is the color input for the font that displays the current status of the update. It must be prefixed with $.
+It is important to notice that the colors are read BGR instead of RGB for some reason.
+
 ## Known Issues
 * Version 2.6.4.8 is stable but can't open the Client unless it's run with Admin Privileges.
 * Version 2.6.4.13b is stable but can't update itself through its own patches.
