@@ -16,7 +16,7 @@ Using Visual Studio, build the tool from the Solution Explorer.
 Linux
 -----
 
-Using make, build the tool with the following command: `make csv2yaml`
+Using make, build the tool with the following command: `make tools`
 
 Running CSV2YAML
 ================
